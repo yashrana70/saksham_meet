@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-meet-blue-light/80 backdrop-blur-md border border-white/10 shadow-xl;
+  }
+  .glass-panel-dark {
+    @apply bg-meet-blue-dark/90 backdrop-blur-lg border border-white/5;
+  }
+}
+
+body {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  @apply bg-meet-blue-dark text-white overflow-x-hidden;
+}
+
+/* Custom Scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(2, 12, 27, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 153, 51, 0.5);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 153, 51, 0.8);
+}
